@@ -1,0 +1,21 @@
+{
+  "name": "InstaStore - IG E-Commerce Platform",
+  "short_name": "InstaStore",
+  "description": "Setup your e-commerce store in minutes directly from your phone.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#090d16",
+  "theme_color": "#16a34a",
+  "icons": [
+    {
+      "src": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=192&q=80",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?w=512&q=80",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
